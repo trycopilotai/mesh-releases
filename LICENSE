@@ -1,0 +1,11 @@
+Release repository license notice
+
+Each downloadable package retains its bundled software licenses and attribution
+notices. No single repository-level license overrides those component terms or
+grants additional rights to NVIDIA, Microsoft or other third-party software.
+
+For Mesh 581 Windows CUDA R8, see licenses/RUNTIME-LICENSE-NOTICE.txt,
+licenses/THIRD-PARTY-NOTICES.txt, licenses/NVIDIA-CUDA-12.8-LICENSE.txt and the
+included Microsoft Visual C++ runtime license documents inside the portable ZIP.
+Models are separate downloads under their publishers' licenses.
+
