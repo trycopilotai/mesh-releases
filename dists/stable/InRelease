@@ -1,0 +1,26 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+Valid-Until: Mon, 27 Dec 2027 21:34:13 +0000
+Acquire-By-Hash: yes
+Architectures: amd64 arm64
+ButAutomaticUpgrades: yes
+Codename: stable
+Components: main
+Date: Sun, 27 Dec 2026 21:34:13 +0000
+Label: Mesh
+NotAutomatic: yes
+Origin: Mesh
+Suite: stable
+SHA256:
+ 0d6608a7453f2f383a6299bf407b0604642243fabeb8201b3086600210372edc              796 main/binary-amd64/Packages
+ cb877054b486685a934885ddebee74a229d5fd7db65135d8c30162de65f9e4b2              526 main/binary-amd64/Packages.gz
+ 83bdf46032ee3c820f5be53f01ab8ca1e69a005bc1afb3cf1dd20b39ebd86897              796 main/binary-arm64/Packages
+ 12051369976c48cd4eebf79509c9eacbc150ba5cf9642c45011a2e33ab40c596              523 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYIAB0WIQQTEJ4y0oREpU3mNNcuAk+5sJqqogUCazGEVQAKCRAuAk+5sJqq
+omvUAP40bGQ/rvm5BOLQ1RYhCGL7MIjbIifbxTZCDcJHni5wLwD+Jlrzzt8/E0BS
+/V4ekJwHOjOOu+5ROedqGgp0mDfsQwI=
+=s65j
+-----END PGP SIGNATURE-----

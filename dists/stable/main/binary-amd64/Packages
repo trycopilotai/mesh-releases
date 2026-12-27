@@ -1,0 +1,17 @@
+Package: mesh-app
+Architecture: amd64
+Version: 1.0.0.582-2
+Priority: optional
+Section: utils
+Maintainer: Mesh by trycopilot.ai <p13i@users.noreply.github.com>
+Installed-Size: 11734
+Depends: ca-certificates, libc6 (>= 2.34), libcurl4 (>= 7.16.2), libgcc-s1 (>= 3.0), libssl3 (>= 3.0.0), libstdc++6 (>= 12)
+Filename: pool/main/m/mesh-app/mesh-app_1.0.0.582-2_amd64.deb
+Size: 2045940
+SHA256: 50a27bc7e8ddba2749bc0f88f8a94524966d547c98caec41559fe7b8f29ad8d2
+Homepage: https://github.com/trycopilotai/mesh-releases
+Description: Mesh command-line chat and peer host for local language models
+ Run a GGUF model on the CPU, join a private Mesh session, or share a
+ model with other devices. Includes mesh-cli, mesh-host and the optional
+ mesh-ring-worker helper. Model downloads and hosting are opt-in.
+
