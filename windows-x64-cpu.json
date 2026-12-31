@@ -2,10 +2,10 @@
   "schema_version": 1,
   "platform": "windows-x64-cpu",
   "version": "1.0.0.582",
-  "build_id": "10001",
-  "url": "https://github.com/trycopilotai/mesh-releases/releases/download/windows-1.0.0.582-10001/Mesh-1.0.0.582-x64-Setup.exe",
-  "sha256": "aa1d777afb6bfee8d0f7221ab78bb0c5f3738682812ded27b9775d6a598ef9d0",
+  "build_id": "11001",
+  "url": "https://github.com/trycopilotai/mesh-releases/releases/download/windows-1.0.0.582-11001/Mesh-1.0.0.582-x64-Setup.exe",
+  "sha256": "628044a6b8d2f85da29c369fb515ebf67c7e8ede1f53390bf7c4f7ef53e57a4e",
   "signing_status": "unsigned",
   "visibility": "public",
-  "published_at": "2026-12-31T03:54:42Z"
+  "published_at": "2026-12-31T07:40:35Z"
 }
